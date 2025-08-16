@@ -1,0 +1,17 @@
+Query: SELECT products.*
+FROM products
+INNER JOIN merek ON products."merekId" = merek.id
+WHERE CAST(products.price AS INTEGER) BETWEEN 100000 AND 200000 AND products.stock > 5
+ORDER BY CAST(products.price AS INTEGER) ASC;
+
+Migrasi database merupakan metode yang digunakan untuk melakukan inisialisaasi dari suatu database dengan membuat script yang akan berisikan
+query-query untuk membuat database, table, serta constraint dari table. Dalam proses development pada project ExpressJS Migration dapat dilakukan
+dengan menggunakan ORM, salah satu contohnya adalah Sequelize. Sequelize memiliki fitur Migration dimana kita dapat membuat script migrasi bukan
+dengan menggunakan SQL namun menggunakan interface dan API yang telah disediakan oleh Sequelize untuk membuat migrasi tersebut. Berikut step-stepny
+1. Install package-package yang dibutuhkan
+2. Lakukan inisialisasi Sequelize dengan menjalankan perintah "npx sequelize-cli init"
+3. Buat file migrasi dengan menjalankan perintah "npx sequelize migration:generate --name {name migrasi}"
+4. lalu gunakan API dari sequelize untuk membuat table, beserta constraintnya jika ada pada function async up
+5. jangan lupa untuk membuat script down dari table pada function async down. ini berguna jika kita ingin meng-undo Migration yang dilakukan
+6. Lakukan migration dengan menjalankan perintah "npx sequelize-cli db:migrate". ini akan menjalankan semua file migration kita
+7. Jika ingin undo maka jalankan perintah "npx sequelize-cli db:migrate:undo"

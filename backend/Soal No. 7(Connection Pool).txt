@@ -1,0 +1,7 @@
+Connection pool merukana metode penyimpanan beberapa koneks dari database dalam memori, yang bertujuan untuk mengurangi beban komputasi
+saat membuka dan menutup koneksi, sehingga connection dapat digunakan kembali jika dibutuhkan, sehingga dapat meningkatkan performa dari server
+baik itu dari segi memori yang digunakan ataupun kecepatan respons dari server
+
+Cara implementasinya ketika menggunakan ORM adalah saat kita membuat koneksi dari maka kita harus membuat konfigurasi pada attribut pool dari constructor
+Sequelize, kita bisa mendefinisikan berapa maksimal dari connection yang akan dibuat, minimal dari connection yang harus dibuat dan waktu tunggu connection
+sebelum di hapus dari memori. Selanjutnya Sequelize akan melakukan management dari connection pool secara otomatis

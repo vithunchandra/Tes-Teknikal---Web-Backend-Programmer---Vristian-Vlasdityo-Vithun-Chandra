@@ -1,0 +1,13 @@
+Sebagai seorang backend programmer, saya memiliki kelebihan dalam design pattern dan design system dimana setiap kali saya membuat project untuk backend, saya pasti akan
+menggunakan pattern yang sesuai dengan project yang dibuat, misalnnya pada project yang memang sangat besar dan membutuhkan scalable yang tinggi maka saya akan menggunakan
+feature based structure untuk struktur foldernya sehingga setiap folder merupakan 1 modul yang penuh, sedangkan untuk design patternnya maka saya akan menggunakan
+dependency injection, untuk mengurangi pemakaian memori dari server. Design pattern dan design system juga saya gunakan agar scalable pada project bisa lebih mudah dan 
+dapat semua member juga dapat dengan mudah memahami kodingan dari project, karena sudah ada aturan-aturan dan pattern yang jelas.
+
+Sebagai seorang backend programmer, saya juga selalu melakukan query database yang efficient dimana jika data belum perlu digunakan maka bisa melakukan lazy loading, 
+sebaliknya saya akan menggunakan eager loading. saya juga akan berusaha untuk setiap kali API digunakan, fetching pada database harus seminimal mungkin. sehingga tidak overload
+dan response dapat kembali lebih cepat.
+
+Saya juga sudah mempunyai pengalaman dalam pengembangan aplikasi yang membutuhkan realtime feature, dimana pada backend saya saya menggunakan socket.io untuk membangun fitur
+tersebut. saya juga sudah pernah membuat aplikasi yang mirip tiktok dimana pada backendnya harus mempunyai logic yang kompleks untuk menghandle dan menyinkronkan data
+media yang ada dengan data pada database.
